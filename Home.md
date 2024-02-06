@@ -1,1 +1,3 @@
-Welcome to the maes-rewards wiki!
+**MAES Rewards wiki**
+
+[Meeting Notes](wiki/Meetings)
